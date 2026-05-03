@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Base64ConverterExtension (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "Base64ConverterExtension (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
